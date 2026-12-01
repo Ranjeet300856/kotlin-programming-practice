@@ -37,10 +37,10 @@ KOTLIN-PROGRAMMING-PRACTICE/
 ├── Control Statements/
 ├── Coroutine/
 ├── Exception Handling/
-├── File Handling/
-├── Functions/
+├── File Handling/Text File Handling
+├── Function's
 ├── Generics/
-├── Lambda/
+├── Lambda/Basic Program
 ├── OOPs/
 ├── Packages/
 └── String/
@@ -48,7 +48,7 @@ KOTLIN-PROGRAMMING-PRACTICE/
 ## Technologies Used
 
 - **Language:** Kotlin
-- **IDE:** VS CODE
+- Code Editor: Visual Studio Code (VS Code)
 - **Version Control:** Git & GitHub
 
 ## Learning Goals
