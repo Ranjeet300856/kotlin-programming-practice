@@ -1,2 +1,18 @@
+# Kotlin / Java Compiled Files
+*.class
 *.jar
+
+# Build Directories
+build/
+out/
+
+# Windows Files
 *.lnk
+Thumbs.db
+
+# macOS Files
+.DS_Store
+
+# Temporary Files
+*.tmp
+*.log
