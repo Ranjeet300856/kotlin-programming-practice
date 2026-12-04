@@ -1,6 +1,6 @@
 # Kotlin Programming Practice
 
-A structured collection of **750+ Kotlin programs** covering fundamental to advanced programming concepts. This repository documents my Kotlin learning journey through hands-on coding, problem-solving, and practical examples.
+A structured collection of **820 Kotlin programs** covering fundamental to advanced programming concepts. This repository documents my Kotlin learning journey through hands-on coding, problem-solving, and practical examples.
 
 ## About This Repository
 
@@ -25,25 +25,6 @@ The primary goal is to strengthen programming fundamentals, understand Kotlin co
 - File Handling
 - Packages
 - Kotlin Coroutines
-
-## Repository Structure
-
-Programs are organized into separate folders based on their respective concepts.
-KOTLIN-PROGRAMMING-PRACTICE/
-│
-├── Advance Function/
-├── Arrays/
-├── Collections/
-├── Control Statements/
-├── Coroutine/
-├── Exception Handling/
-├── File Handling/Text File Handling
-├── Function's
-├── Generics/
-├── Lambda/Basic Program
-├── OOPs/
-├── Packages/
-└── String/
 
 ## Technologies Used
 
